@@ -1,7 +1,7 @@
-# Need statement
+##  1. Need statement
 We are trying to design a cookie mould making machine which can mould the given sample into particular shape.This machine is useful in many small scale industries and various bakery applications.
 
-## Question and Answers
+## 2. Question and Answers
 
 |Sl.No| Questions | Answers | Objective/Constraint/Function|
 |-----|-----------|---------|------------------------------|
