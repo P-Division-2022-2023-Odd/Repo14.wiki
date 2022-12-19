@@ -35,7 +35,7 @@ We are trying to design a cookie mould making machine which can mould the given 
 |04| The machie should be hygenic |
 |05| It is cost-effective|
 
-### Problem Defination (V1.1)
+### Problem Definition (V1.1)
 Design a semi-automatic mould making machine which should be portable and hygenic and should mould the given sample into specifc shape.The machine should be cost-effective and it should not cross the budget.
  ## 2.2 Constraints 
 |Sl.No| Constraints |
@@ -48,7 +48,7 @@ Design a semi-automatic mould making machine which should be portable and hygeni
 |06| The source for the machine to run should be either electricity or battery |
 |07|The machine should function 3 hrs continuosly|
 
-### Problem Defination (V1.2)
+### Problem Definition (V1.2)
 Design a semi-automatic mould making machine which should be portable and hygenic and should mould the given sample into specifc shape.The machine should be cost-effective and it should not cross the budget. The size of the machine should be 2ft x 2ft x 2ft. It shuld weigh less than 5 kgs. The budget should be less than Rs.3500 and aleast two moulds should be prepared per minute.The material used for moulding should be either butterpaper or aluminium foil.The source for the machine to run should be either electricity or battery and the machine should function 3 hrs continuosly.
 
 ## 2.3 Functions 
@@ -62,7 +62,7 @@ Design a semi-automatic mould making machine which should be portable and hygeni
  |06| Casing should be done |
 |07| One mould should be prepared within 30sec|
 
-###  Problem Defination (V1.3)
+###  Problem Definition (V1.3)
 Design a semi-automatic mould making machine which should be portable and hygenic and should mould the given sample into specifc shape.The machine should be cost-effective and it should not cross the budget. The size of the machine should be 2ft x 2ft x 2ft. It shuld weigh less than 5 kgs. The budget should be less than Rs.3500 and aleast two moulds should be prepared per minute.The material used for moulding should be either butterpaper or aluminium foil.The source for the machine to run should be either electricity or battery and the machine should function 3 hrs continuosly.The material should be detected before moulding.The shapeof the mould should be 6 pointed star andthe machine should give an alert message after moulding the given material.The machine should not produce any should whle preparing the moulds and one mould should be prepared within 30 sec. Finally,the machine should be cased.
 
 
