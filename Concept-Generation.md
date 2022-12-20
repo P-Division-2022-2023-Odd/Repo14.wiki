@@ -1,4 +1,4 @@
-# Establishing Functions
+#1. Establishing Functions
 |Sl.No| Functions |
 |-----|-----------|
 |01|Stacking|
@@ -15,7 +15,7 @@
  
 ![image](https://user-images.githubusercontent.com/119985266/208630362-f90cc313-2e5e-4d5f-8c7d-3b8122dfce64.png)
 
-# Morphological Chart
+# 2.Morphological Chart
 |Sl.no | Subfunctions |Means 1|Means 2 | Means 3| Means 4|
 |-----|---------------|-------|--------|--------|--------|
 |01|Stacking|Aluminum mesh| Metal plate| Card sheet plate |
@@ -26,6 +26,10 @@
 |06|Process completion |Motion sensor| IR sensor |
 |07|Storage|Plastic Container| Cardboard | metal container |
 |08|Casing| Foamboard | Acrylic sheet | plywood |
+
+# Generated Concepts 
+
+## Concept 1
 
 
 
