@@ -15,4 +15,6 @@
 |Cost|
 |User friendly|
 |Semi-automatic|
-|
+|Score(+)|
+|Score(-)|
+|Total|
